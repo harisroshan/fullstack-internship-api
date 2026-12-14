@@ -1,0 +1,131 @@
+[
+  {
+    "title": "Frontend Engineering Intern",
+    "company": "CloudPulse Technologies",
+    "domain": "Engineering",
+    "work_type": "Remote",
+    "location": "Bengaluru, India",
+    "stipend": "\u20b935,000 / month",
+    "duration": "6 Months",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Accessibility"
+    ],
+    "description": "Build responsive, WCAG-compliant user interfaces for our cloud analytics dashboard alongside senior UI engineers."
+  },
+  {
+    "title": "Product Design Intern",
+    "company": "PixelCraft Studio",
+    "domain": "Design",
+    "work_type": "Hybrid",
+    "location": "Chennai, India",
+    "stipend": "\u20b928,000 / month",
+    "duration": "3 Months",
+    "skills": [
+      "Figma",
+      "Design Systems",
+      "User Research",
+      "Prototyping"
+    ],
+    "description": "Collaborate with product managers and developers to craft intuitive user flows and maintain our cross-platform component library."
+  },
+  {
+    "title": "Data Science & ML Intern",
+    "company": "Quantify AI",
+    "domain": "Data Science",
+    "work_type": "On-site",
+    "location": "Hyderabad, India",
+    "stipend": "\u20b940,000 / month",
+    "duration": "6 Months",
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Machine Learning"
+    ],
+    "description": "Analyze large-scale customer datasets, build predictive churn models, and present actionable insights to stakeholders."
+  },
+  {
+    "title": "Associate Product Manager Intern",
+    "company": "FinBridge",
+    "domain": "Product",
+    "work_type": "Hybrid",
+    "location": "Mumbai, India",
+    "stipend": "\u20b932,000 / month",
+    "duration": "4 Months",
+    "skills": [
+      "Product Strategy",
+      "Agile",
+      "Data Analysis",
+      "Wireframing"
+    ],
+    "description": "Own feature discovery, write user stories, and coordinate sprint releases for our consumer payments mobile app."
+  },
+  {
+    "title": "Backend Systems Intern",
+    "company": "ScaleGrid",
+    "domain": "Engineering",
+    "work_type": "Remote",
+    "location": "Pune, India",
+    "stipend": "\u20b938,000 / month",
+    "duration": "6 Months",
+    "skills": [
+      "Node.js",
+      "PostgreSQL",
+      "REST APIs",
+      "Docker"
+    ],
+    "description": "Design scalable microservices, optimize database queries, and improve API latency for high-throughput workloads."
+  },
+  {
+    "title": "UX Research Intern",
+    "company": "CivicTech Labs",
+    "domain": "Design",
+    "work_type": "Remote",
+    "location": "Delhi NCR, India",
+    "stipend": "\u20b925,000 / month",
+    "duration": "3 Months",
+    "skills": [
+      "Usability Testing",
+      "Interviews",
+      "Information Architecture"
+    ],
+    "description": "Conduct user interviews and usability audits to ensure public-service web portals are easy to navigate for everyone."
+  },
+  {
+    "title": "Full Stack Web Intern",
+    "company": "NexaFlow",
+    "domain": "Engineering",
+    "work_type": "Hybrid",
+    "location": "Bengaluru, India",
+    "stipend": "\u20b936,000 / month",
+    "duration": "6 Months",
+    "skills": [
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "SQLite",
+      "CSS"
+    ],
+    "description": "Develop end-to-end features, build RESTful API endpoints, and write automated integration tests."
+  },
+  {
+    "title": "Data Analytics Intern",
+    "company": "MetricPulse",
+    "domain": "Data Science",
+    "work_type": "Remote",
+    "location": "Remote, India",
+    "stipend": "\u20b930,000 / month",
+    "duration": "4 Months",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Python"
+    ],
+    "description": "Create automated KPI dashboards and analyze funnel conversion metrics for B2B SaaS products."
+  }
+]
